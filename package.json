@@ -1,0 +1,11 @@
+{
+  "name": "number9-playwright-otp",
+  "version": "1.0.0",
+  "description": "Playwright fixture for isolated SMS OTP, Voice OTP & Temp Email testing in parallel CI",
+  "main": "src/index.ts",
+  "license": "MIT",
+  "keywords": ["playwright", "otp", "sms", "voice-otp", "e2e", "testing", "ci"],
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
+  }
+}
